@@ -1,36 +1,6 @@
+# Hi there, I'm Salloni! 🧬👨‍🍳
 
-# Hi there, I'm Salloni! 👋
-
-### Bioinformatics Master's Graduate | Professional Chef | Data Enthusiast
-
-I recently completed my **Master's in Bioinformatics from University of Bristol**. During my academic studies, I also trained and worked as a **Professional Chef**. This unique dual path allowed me to master the art of data precision in the lab and high-pressure multitasking in the kitchen.
-
----
-
-## 🎓 Featured Project: Master's Dissertation
-**[Title of your Dissertation goes here]**
-*A brief one-sentence description of the biological problem you solved.*
-> [Link to Repository - We will add this later!]
-
----
-
-## 🛠️ My Technical Toolbox
-* **Data Analysis:** Python (Pandas, NumPy), R
-* **Bioinformatics:** Sequence Alignment, Genomics, Molecular Modeling
-* **Tools:** Git, Bash
-* **Soft Skills:** High-pressure multitasking, precision, and team leadership
-
----
-
-## 🍳 Why Food & Data?
-I believe both fields require the same thing: **high-quality inputs and a perfect process.** Whether I'm analyzing genomic sequences or perfecting a recipe, I'm obsessed with the "why" behind the results.
-
-- 📫 How to reach me: [Your LinkedIn Link] or [Your Email]
-- ⚡ Fun fact: I can debug a script and de-bone a chicken with equal precision.
-
-# Hi, I'm Salloni! 🧬👨‍🍳
-
-### Bioinformatics MSc (Bristol) | Professional Chef | Future FoodTech Innovator
+### Bioinformatics MSc | Professional Chef | Future FoodTech Innovator
 
 I recently completed my **Master's in Bioinformatics from University of Bristol**. During my academic studies, I also trained and worked as a **Professional Chef**. I specialize in **Genomics and Data Analytics**, with a unique perspective gained from the high-pressure environment of professional kitchens. I bridge the gap between complex biological data and the sensory world of food technology.
 
@@ -53,5 +23,5 @@ I recently completed my **Master's in Bioinformatics from University of Bristol*
 * **Tools:** Git, Bash
 * **Soft Skills:** High-pressure multitasking, precision, and team leadership
 
-- 📫 How to reach me: [(https://www.linkedin.com/in/salloni-surve-0a5159242/)] or [salsur012@gmail.com]
+- 📫 How to reach me: [(https://www.linkedin.com/in/salloni-surve-0a5159242/)] or [(salsur012@gmail.com)]
 - ⚡ Fun fact: I can debug a script and de-bone a chicken with equal precision.
