@@ -12,6 +12,8 @@ I recently completed my **Master's in Bioinformatics from University of Bristol*
 
 ## 🔬 Featured Research: Fungal Gene Synteny Analysis
 My dissertation explored how evolutionary history and ecological demands shape the genomic architecture of fungi. 
+👉 [View the Full Project Here](https://github.com/Salloni-Surve/lichen-synteny-analysis)
+
 
 **Key Technical Achievement:**
 - Built a high-throughput pipeline on a **High-Performance Computing (HPC)** cluster using **Python** and **R**.
