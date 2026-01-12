@@ -4,18 +4,18 @@
 
 I recently completed my **Master's in Bioinformatics from University of Bristol**. During my academic studies, I also trained and worked as a **Professional Chef**. I specialize in **Genomics and Data Analytics**, with a unique perspective gained from the high-pressure environment of professional kitchens. I bridge the gap between complex biological data and the sensory world of food technology.
 
-- [cite_start]🎓 **MSc Bioinformatics (University of Bristol):** Researched genome structural evolution and functional gene conservation[cite: 1, 4, 11].
+- 🎓 **MSc Bioinformatics (University of Bristol):** Researched genome structural evolution and functional gene conservation.
 - 👨‍🍳 **Professional Chef:** Trained in the UK while completing my Master's, mastering precision and teamwork.
 - 🚀 **FoodTech Goal:** Applying comparative genomics to optimize fermentation, flavor profiles, and sustainable food systems.
 
 ---
 
 ## 🔬 Featured Research: Fungal Gene Synteny Analysis
-[cite_start]My dissertation explored how evolutionary history and ecological demands shape the genomic architecture of fungi[cite: 1, 4, 5]. 
+My dissertation explored how evolutionary history and ecological demands shape the genomic architecture of fungi. 
 
 **Key Technical Achievement:**
-- [cite_start]Built a high-throughput pipeline on a **High-Performance Computing (HPC)** cluster using **Python** and **R**.
-- [cite_start]Analyzed 38 fungal genomes to identify conserved blocks of genes responsible for core biological processes like **protein synthesis**[cite: 1, 9, 56].
+- Built a high-throughput pipeline on a **High-Performance Computing (HPC)** cluster using **Python** and **R**.
+- Analyzed 38 fungal genomes to identify conserved blocks of genes responsible for core biological processes like **protein synthesis**.
 
 ## 🛠️ My Technical Toolbox
 * **Data Analysis:** Python (Pandas, NumPy), R
