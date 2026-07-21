@@ -6,21 +6,23 @@ I recently completed my **Master's in Bioinformatics from University of Bristol*
 
 - 🎓 **MSc Bioinformatics (University of Bristol):** Researched genome structural evolution and functional gene conservation.
 - 👨‍🍳 **Professional Chef:** Trained in the UK while completing my Master's, mastering precision and teamwork.
-- 🚀 **FoodTech Goal:** Applying comparative genomics to optimize fermentation, flavor profiles, and sustainable food systems.
+- 🚀 **Career Goal:** Working as a Data analyst with a future goal of moving into product.
 
 ---
 
-## 🔬 Featured Research: Fungal Gene Synteny Analysis
+## 🔬 Featured Research: 
+
+# Fungal Gene Synteny Analysis
 My dissertation explored how evolutionary history and ecological demands shape the genomic architecture of fungi. 
 👉 [View the Full Project Here](https://github.com/Salloni-Surve/lichen-synteny-analysis)
 
+# Olist E-Commerce BI Analysis
+A personal project analysing over 100,000 real orders from a large Brazilian online marketplace, to understand what drives sales, delivery speed, and customer satisfaction.
+👉 [View the Full Project Here](https://github.com/Salloni-Surve/olist-ecommerce)
 
-**Key Technical Achievement:**
-- Built a high-throughput pipeline on a **High-Performance Computing (HPC)** cluster using **Python** and **R**.
-- Analyzed 38 fungal genomes to identify conserved blocks of genes responsible for core biological processes like **protein synthesis**.
 
 ## 🛠️ My Technical Toolbox
-* **Data Analysis:** Python (Pandas, NumPy), R
+* **Data Analysis:** : SQL (MySQL), Python (Pandas, NumPy, Matplotlib, Seaborn), R (Tidyverse, ggplot2), Power BI (building dashboards and reports, basic DAX formulas, data modelling)
 * **Bioinformatics:** Sequence Alignment, Genomics, Molecular Modeling
 * **Tools:** Git, Bash
 * **Soft Skills:** High-pressure multitasking, precision, and team leadership
